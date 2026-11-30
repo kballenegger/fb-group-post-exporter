@@ -109,8 +109,6 @@ All runtime knobs live in the `CONFIG` object at the top of the userscript:
   the run saw and which heuristics fired.
 - For very long activity feeds the export can take a while — the status
   line in the panel shows live progress.
-- Running this may violate Facebook's Terms of Service. Use at your own
-  risk and only on your own account / your own content.
 
 ## Developer / CDP harness
 
